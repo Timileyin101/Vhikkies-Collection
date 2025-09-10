@@ -1,0 +1,4 @@
+import successAnimation from "../assets/animations/success.json";
+import LottiePlayer from "./LottiePlayer";
+
+<LottiePlayer animationData={successAnimation} width={250} height={250} loop={false} />
